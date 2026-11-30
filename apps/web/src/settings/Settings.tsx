@@ -625,6 +625,13 @@ export const SETTINGS: Settings = {
         supportedLevelsAreOrdered: true,
         displayName: _td("labs|feature_element_call_document_pip"),
         description: _td("labs|feature_element_call_document_pip_description"),
+        // Only the React component can be moved into another window, so this is greyed out without it
+        controller: new IncompatibleController(
+            "feature_element_call_react",
+            false,
+            false,
+            _td("labs|feature_element_call_document_pip_requires_react"),
+        ),
         default: false,
     },
     "feature_matrixrtc_slots": {
