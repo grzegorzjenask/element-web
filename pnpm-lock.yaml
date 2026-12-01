@@ -507,7 +507,7 @@ importers:
         version: 7.29.14
       '@element-hq/element-call-component':
         specifier: 0.29.0
-        version: 0.29.0(@vector-im/compound-design-tokens@11.3.0)(@vector-im/compound-web@10.5.0)(matrix-js-sdk@https://codeload.github.com/matrix-org/matrix-js-sdk/tar.gz/98cf8e38421e6ca24733c856a3d33df4452917de)(react-dom@19.3.1)(react@19.3.1)
+        version: 0.29.0(@vector-im/compound-design-tokens@11.3.0)(@vector-im/compound-web@10.5.0)(matrix-js-sdk@https://codeload.github.com/matrix-org/matrix-js-sdk/tar.gz/389395b82f1ce850d3d769f26d3a0cb42de78f0c)(react-dom@19.3.1)(react@19.3.1)
       '@element-hq/element-web-module-api':
         specifier: workspace:*
         version: link:../../packages/module-api
@@ -633,7 +633,7 @@ importers:
         version: 1.0.3
       matrix-js-sdk:
         specifier: github:matrix-org/matrix-js-sdk#develop
-        version: https://codeload.github.com/matrix-org/matrix-js-sdk/tar.gz/98cf8e38421e6ca24733c856a3d33df4452917de
+        version: https://codeload.github.com/matrix-org/matrix-js-sdk/tar.gz/389395b82f1ce850d3d769f26d3a0cb42de78f0c
       matrix-widget-api:
         specifier: ^1.20.0
         version: 1.20.0
@@ -1380,8 +1380,8 @@ importers:
         specifier: ^1.7.0
         version: 1.16.0
       '@tanstack/react-virtual':
-        specifier: 3.14.26
-        version: 3.14.26(react-dom@19.3.1)(react@19.3.1)
+        specifier: 3.14.28
+        version: 3.14.28(react-dom@19.3.1)(react@19.3.1)
       '@vector-im/compound-design-tokens':
         specifier: 'catalog:'
         version: 11.3.0(@types/react@19.3.0)(react@19.3.1)
@@ -5976,14 +5976,14 @@ packages:
     resolution: {integrity: sha512-4BAffykYOgO+5nzBWYwE3W90sBgLJoUPRWWcL8wlyiM8IB8ipJz3UMJ9KXQd1RKQXpKp8Tutn80HZtWsu2u76w==}
     engines: {node: '>=10'}
 
-  '@tanstack/react-virtual@3.14.26':
-    resolution: {integrity: sha512-HUDlfsrYH6ko5xH56L62Mcl/uzT+AGVNMHFuDNqDJMdZWc1AQa2oeVKNUvZ/RWBZQ4TYtyQerFrNvLnp39h65A==}
+  '@tanstack/react-virtual@3.14.28':
+    resolution: {integrity: sha512-zoM4eddIVUsOsunOe26ur+h6YJQbvdzU10a2tKzIovThu5P4SvEyQ+cRx0mbeKfgnR0Mz7KR/NwrZ3GzVnUF/g==}
     peerDependencies:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
       react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  '@tanstack/virtual-core@3.19.11':
-    resolution: {integrity: sha512-/5iHb0RHBvj8Di59FDs4ESNm45jls33aZAi4zccVXZjc/6ZvwQP6nzEYeT6weXjTf9E6/vrp2JhYWRyO+ZP13A==}
+  '@tanstack/virtual-core@3.19.13':
+    resolution: {integrity: sha512-CyCvMm7m5JuvPW6eMPZkZBZk6diySrlUQNNRpQPiEnh2vakyghx82Hw3wW2THFUsl6xJ6uM4lSUaiA2T0oYW8w==}
 
   '@testcontainers/postgresql@12.2.2':
     resolution: {integrity: sha512-ePhFeUswU6aHJ1HETznfnVKuR0KYtGkMfqE1DTltgSt21WokXFby/I+c7g/fPXSE9sfxfE+GtyoUeohejpVcSA==}
@@ -9867,8 +9867,8 @@ packages:
   matrix-events-sdk@0.0.1:
     resolution: {integrity: sha512-1QEOsXO+bhyCroIe2/A5OwaxHvBm7EsSQ46DEDn8RBIfQwN5HWBpFvyWWR4QY0KHPPnnJdI99wgRiAl7Ad5qaA==}
 
-  matrix-js-sdk@https://codeload.github.com/matrix-org/matrix-js-sdk/tar.gz/98cf8e38421e6ca24733c856a3d33df4452917de:
-    resolution: {gitHosted: true, integrity: sha512-8TqK3FRfxJIPACi29FvDkUfHHJrtXqmz3QETr0gIgDN1gsOEqa4qFIisAEqOsNX0FTkXgMU0YO5CFtVrw89oMw==, tarball: https://codeload.github.com/matrix-org/matrix-js-sdk/tar.gz/98cf8e38421e6ca24733c856a3d33df4452917de}
+  matrix-js-sdk@https://codeload.github.com/matrix-org/matrix-js-sdk/tar.gz/389395b82f1ce850d3d769f26d3a0cb42de78f0c:
+    resolution: {gitHosted: true, integrity: sha512-jYlEdFZeHTRxlJFqSYEpFiIqNhpefyx/3NBDS8kwgRGKQ0P1EVYKGMJ3ZXCHxivncf5fGoWrcQGz4hS2XY5e8A==, tarball: https://codeload.github.com/matrix-org/matrix-js-sdk/tar.gz/389395b82f1ce850d3d769f26d3a0cb42de78f0c}
     version: 45.2.0
     engines: {node: '>=22.0.0'}
 
@@ -15403,11 +15403,11 @@ snapshots:
       - supports-color
     optional: true
 
-  '@element-hq/element-call-component@0.29.0(@vector-im/compound-design-tokens@11.3.0)(@vector-im/compound-web@10.5.0)(matrix-js-sdk@https://codeload.github.com/matrix-org/matrix-js-sdk/tar.gz/98cf8e38421e6ca24733c856a3d33df4452917de)(react-dom@19.3.1)(react@19.3.1)':
+  '@element-hq/element-call-component@0.29.0(@vector-im/compound-design-tokens@11.3.0)(@vector-im/compound-web@10.5.0)(matrix-js-sdk@https://codeload.github.com/matrix-org/matrix-js-sdk/tar.gz/389395b82f1ce850d3d769f26d3a0cb42de78f0c)(react-dom@19.3.1)(react@19.3.1)':
     dependencies:
       '@vector-im/compound-design-tokens': 11.3.0(@types/react@19.3.0)(react@19.3.1)
       '@vector-im/compound-web': 10.5.0(@fontsource/inconsolata@5.3.0)(@fontsource/inter@5.3.0)(@types/react-dom@19.3.0)(@types/react@19.3.0)(@vector-im/compound-design-tokens@11.3.0)(react-dom@19.3.1)(react@19.3.1)
-      matrix-js-sdk: https://codeload.github.com/matrix-org/matrix-js-sdk/tar.gz/98cf8e38421e6ca24733c856a3d33df4452917de
+      matrix-js-sdk: https://codeload.github.com/matrix-org/matrix-js-sdk/tar.gz/389395b82f1ce850d3d769f26d3a0cb42de78f0c
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
@@ -18160,13 +18160,13 @@ snapshots:
     dependencies:
       defer-to-connect: 2.0.1
 
-  '@tanstack/react-virtual@3.14.26(react-dom@19.3.1)(react@19.3.1)':
+  '@tanstack/react-virtual@3.14.28(react-dom@19.3.1)(react@19.3.1)':
     dependencies:
-      '@tanstack/virtual-core': 3.19.11(patch_hash=530725d29f16ff8df1f4e58a292a80396ab587fb78c3c174d2ac1ce1377af46c)
+      '@tanstack/virtual-core': 3.19.13(patch_hash=530725d29f16ff8df1f4e58a292a80396ab587fb78c3c174d2ac1ce1377af46c)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@tanstack/virtual-core@3.19.11(patch_hash=530725d29f16ff8df1f4e58a292a80396ab587fb78c3c174d2ac1ce1377af46c)': {}
+  '@tanstack/virtual-core@3.19.13(patch_hash=530725d29f16ff8df1f4e58a292a80396ab587fb78c3c174d2ac1ce1377af46c)': {}
 
   '@testcontainers/postgresql@12.2.2':
     dependencies:
@@ -22694,7 +22694,7 @@ snapshots:
 
   matrix-events-sdk@0.0.1: {}
 
-  matrix-js-sdk@https://codeload.github.com/matrix-org/matrix-js-sdk/tar.gz/98cf8e38421e6ca24733c856a3d33df4452917de:
+  matrix-js-sdk@https://codeload.github.com/matrix-org/matrix-js-sdk/tar.gz/389395b82f1ce850d3d769f26d3a0cb42de78f0c:
     dependencies:
       '@babel/runtime': 8.0.7
       '@matrix-org/matrix-sdk-crypto-wasm': 19.0.1
